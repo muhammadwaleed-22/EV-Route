@@ -1,0 +1,37 @@
+.my-custom-color {
+  color: #2bffb8;
+  font-size: 50px;
+  font-size: 50px;
+  margin: 15px;
+}
+.alin{
+    text-align: center;
+}
+.my-custom-colors{
+  color: #2bffb8;
+  font-size: 30px;
+  font-size: 30px;
+  margin: 5px;
+}
+.bgg{
+    background: linear-gradient(180deg, #193835, #2bffb8), url(images/log.jpg); 
+    background-blend-mode: overlay; 
+    background-size: cover; 
+    background-position: center;
+}
+.icc{
+  color: #193835;
+  font-size: 15px;
+  font-size: 15px;
+  margin: 6px;
+}
+.iccs{
+  color: #fff;
+  font-size: 15px;
+  font-size: 15px;
+  margin: 6px;
+}
+.iccs:hover{
+  color: #193835;
+  
+}

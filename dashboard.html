@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <link rel="stylesheet" href="style.css" />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+        integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+
+    <title>EV Route Dashboard</title>
+</head>
+
+<body class="bg-[#193835]">
+    <div class="flex bg-[#193835]">
+        <input type="checkbox" id="menu-toggle" class="peer hidden" />
+
+        <label for="menu-toggle" class="fixed inset-0 bg-black/50 z-30 hidden peer-checked:block lg:hidden"></label>
+
+        <aside
+            class="fixed lg:static z-40 top-0 left-0 w-[75%] sm:w-[40%] lg:w-[15%] min-h-screen bg-[#0F2220] flex flex-col transform -translate-x-full peer-checked:translate-x-0 lg:translate-x-0 transition-transform duration-300">
+            <div class="flex items-center space-x-4 m-4">
+                <img src="https://api.dicebear.com/7.x/avataaars/svg?seed=Sarah"
+                    class="w-8 h-8 rounded-full bg-white" />
+                <div>
+                    <h3 class="text-white text-[0.85rem] text-lg">Sarah k.</h3>
+                    <p class="text-gray-400 text-[0.55rem] text-sm">EV Enthusiast</p>
+                </div>
+            </div>
+
+            <ul class="px-4 py-4">
+                <li class="p-1 rounded-lg bg-[#2bffb8] text-[#193835]"><i
+                        class="fa-regular fa-window-restore icc"></i><a href="dashboard.html">Dashboard</a></li>
+                <li class="p-1 rounded-lg text-white hover:bg-[#2bffb8] hover:text-[#193835] iccs"><i
+                        class="fa-solid fa-map iccs"></i><a href="map.html">Live
+                        Map</a></li>
+                <li class="p-1 rounded-lg text-white hover:bg-[#2bffb8] hover:text-[#193835] iccs"><i
+                        class="fa-solid fa-route iccs"></i><a href="#">Trip
+                        Planner</a></li>
+                <li class="p-1 rounded-lg text-white hover:bg-[#2bffb8] hover:text-[#193835] iccs"><i
+                        class="fa-solid fa-car iccs"></i><a href="myvehicle.html">My Vehicles</a></li>
+                <li class="p-1 rounded-lg text-white hover:bg-[#2bffb8] hover:text-[#193835] iccs"><i
+                        class="fa-solid fa-gears iccs"></i><a href="#">Settings</a>
+                </li>
+                <li class=" px-3 rounded-lg text-white"><i class="fa-solid fa-arrow-right-from-bracket iccs"></i><a
+                        href="index.html">Logout</a>
+            </ul>
+        </aside>
+
+        <main class="flex-1 flex flex-col mx-6 mt-4">
+            <label for="menu-toggle"
+                class="lg:hidden w-fit mb-4 px-3 py-2 rounded-lg bg-[#2bffb8] text-[#193835] font-semibold">☰</label>
+            <div class="min-h-screen p-2 font-sans text-white">
+                <div class="flex flex-col space-y-1 md:flex-row md:items-center md:justify-between md:space-y-0">
+                    <h1 class="text-2xl font-bold">Good morning, Sarah</h1>
+
+                    <div class="flex flex-wrap gap-3">
+                        <button
+                            class="flex items-center gap-2 rounded-lg text-[#193835] bg-[#2bffb8] px-4 py-2 font-semibold transition">
+                            <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5" fill="none" viewBox="0 0 24 24"
+                                stroke="currentColor">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                                    d="M9 20l-5.447-2.724A2 2 0 013 15.382V6.418a2 2 0 011.106-1.789L9 2m0 18l6-3m-6 3V2m6 15l4.447 2.224A2 2 0 0021 17.418V8.582a2 2 0 00-1.106-1.789L15 4m0 13V4m0 0L9 2" />
+                            </svg>
+                            Plan a New Trip
+                        </button>
+
+                        <button
+                            class="flex items-center gap-2 rounded-lg bg-[#0F2220] border border-gray-700 px-4 py-2 font-semibold transition">
+                            <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5" fill="none" viewBox="0 0 24 24"
+                                stroke="currentColor">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                                    d="M13 10V3L4 14h7v7l9-11h-7z" />
+                            </svg>
+                            Find a Charger
+                        </button>
+                    </div>
+                </div>
+
+                <div class="mt-5 overflow-hidden rounded-xl bg-[#0F2220] border border-gray-800 p-6">
+                    <div class="flex flex-col lg:flex-row lg:items-center lg:justify-between">
+
+                        <div class="flex-1 space-y-1">
+                            <div>
+                                <h2 class="text-xl">My Tesla Model 3</h2>
+                                <div class="mt-3 h-3 w-full max-w-md rounded-full bg-gray-700">
+                                    <div class="h-3 w-[80%] rounded-full bg-[#2bffb8]"></div>
+                                </div>
+                                <p class="mt-2 text-sm text-gray-400 font-medium">Estimated Range: 250 miles</p>
+                            </div>
+
+                            <button
+                                class="rounded-lg text-[#193835] bg-[#2bffb8] px-6 py-2 text-sm font-semibold transition">
+                                Change Vehicle
+                            </button>
+                        </div>
+
+                        <div class="mt-2 lg:mt-0 lg:ml-6">
+                            <div class="relative h-30 w-full overflow-hidden rounded-xl bg-black/20 lg:h-48 lg:w-80">
+                                <img src="images/dsb.jpg"
+                                    alt="Tesla Model 3" class="h-50 w-80 object-cover"/>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="max-w-7xl mx-auto p-4 md:p-6">
+    <div class="grid grid-cols-1 lg:grid-cols-3 gap-6">
+      <div class="lg:col-span-2">
+        <h2 class="text-xl text-white font-semibold mb-4">Recent Trips</h2>
+
+        <div class="space-y-4">
+          <div class="bg-[#0f211f] rounded-xl p-4 flex items-center justify-between">
+            <div>
+              <p class="font-medium text-white">Home to Office</p>
+              <p class="text-sm text-slate-400">May 20, 2024 · 15.2 miles</p>
+            </div>
+            <button class="bg-[#2bffb8] text-[#193835] px-4 py-2 rounded-lg text-sm font-medium flex items-center gap-2">
+              <i class="fa-solid fa-repeat icc"></i> Repeat Trip
+            </button>
+          </div>
+
+          <div class="bg-[#0f211f] rounded-xl p-4 flex items-center justify-between">
+            <div>
+              <p class="font-medium text-white">Trip to Downtown Mall</p>
+              <p class="text-sm text-slate-400">May 18, 2024 · 22.8 miles</p>
+            </div>
+            <button class="bg-[#2bffb8] text-[#193835] px-4 py-2 rounded-lg text-sm font-medium flex items-center gap-2">
+              <i class="fa-solid fa-repeat icc"></i> Repeat Trip
+            </button>
+          </div>
+
+          <div class="bg-[#0f211f] rounded-xl p-4 flex items-center justify-between">
+            <div>
+              <p class="font-medium text-white">Lakeview Park Weekend</p>
+              <p class="text-sm text-slate-400">May 12, 2024 · 64.1 miles</p>
+            </div>
+            <button class="bg-[#2bffb8] text-[#193835] px-4 py-2 rounded-lg text-sm font-medium flex items-center gap-2">
+              <i class="fa-solid fa-repeat icc"></i> Repeat Trip
+            </button>
+          </div>
+        </div>
+      </div>
+
+      <div class="bg-[#0f211f] rounded-xl p-4 flex flex-col mt-10">
+        <h2 class="text-lg text-white font-semibold mb-3">Nearby Chargers</h2>
+
+        <div class="flex-1 rounded-lg overflow-hidden mb-4">
+          <div class="w-full h-full bg-slate-700 flex items-center justify-center text-slate-400">
+            <iframe width="100%" height="100%" frameborder="0" scrolling="no" marginheight="0" marginwidth="0"
+              src="https://www.openstreetmap.org/export/embed.html?bbox=-122.531%2C37.701%2C-122.332%2C37.818&amp;layer=mapnik"
+              class="grayscale-[0.8] contrast-[1.2] invert-[0.9] hue-rotate-[180deg]"
+              title="Interactive EV Charger Map"></iframe>    
+          </div>
+        </div>
+
+        <div class="flex gap-2">
+          <select class="w-1/2 bg-[#2bffb8] text-[#193835] px-3 py-2 text-[0.85rem]">
+            <option>Any Connection</option>
+          </select>
+          <select class="w-1/2 bg-[#2bffb8] text-[#193835] px-3 py-2 text-[0.85rem]">
+            <option>Any Speed</option>
+          </select>
+        </div>
+      </div>
+
+    </div>
+  </div>
+            </div>
+            <!-- Last Div Start -->
+             
+        </main>
+
+    </div>
+
+
+</body>
+
+</html>

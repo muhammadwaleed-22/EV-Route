@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <link rel="stylesheet" href="style.css" />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+        integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <title>EV Route Signin</title>
+</head>
+
+<body style="background: linear-gradient(180deg, #193835, #2bffb8), url(images/log.jpg); background-blend-mode: overlay; background-size: cover; background-position: center;">
+    <div class="min-h-screen flex flex-col md:flex-row">
+    
+        <div class="w-full md:w-1/2 h-96 md:h-auto">
+        </div>
+        <div class="w-full md:w-1/2 min-h-screen bg-[#151a24] text-white flex items-center justify-center p-6 font-sans">
+            <div class="w-full max-w-md space-y-8">
+                <div class="flex flex-col items-center">
+                    <div class="flex items-center gap-2 mb-6">
+                        <div class="flex justify-center mb-4">
+                            <i class="fa-solid fa-charging-station my-custom-colors text-4xl"></i>
+                        </div>
+                        <span class="text-2xl font-bold">Charge Finder</span>
+                    </div>
+                    <h1 class="text-3xl md:text-4xl font-extrabold tracking-tight text-center md:text-left">Welcome Back!</h1>
+                    <p class="mt-2 text-sm md:text-base text-slate-400 text-center md:text-left">Log in to find your next charge</p>
+                </div>
+
+                <form class="mt-8 space-y-4">
+                    <div>
+                        <label class="block text-sm font-semibold mb-2">Email or Username</label>
+                        <input type="text" placeholder="You@example.com"
+                            class="w-full px-4 py-3 rounded-lg bg-[#1e293b] border border-slate-700 text-slate-300 focus:outline-none focus:ring-2 focus:ring-blue-500">
+                    </div>
+
+                    <div>
+                        <div class="flex justify-between items-center mb-2">
+                            <label class="text-sm font-semibold">Password</label>
+                            <a href="forgot.html" class="text-sm font-medium text-[#2bffb8] hover:text-[#2bffb8]-300">Forgot Password?</a>
+                        </div>
+                        <div class="relative">
+                            <input type="password" placeholder="Enter your password"
+                                class="w-full px-4 py-3 rounded-lg bg-[#1e293b] border border-slate-700 text-slate-300 focus:outline-none focus:ring-2 focus:ring-blue-500">
+                            <button type="button" class="absolute right-3 top-3.5 text-slate-500">
+                                <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                                        d="M15 12a3 3 0 11-6 0 3 3 0 016 0z"></path>
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                                        d="M2.458 12C3.732 7.943 7.523 5 12 5c4.478 0 8.268 2.943 9.542 7-1.274 4.057-5.064 7-9.542 7-4.477 0-8.268-2.943-9.542-7z">
+                                    </path>
+                                </svg>
+                            </button>
+                        </div>
+                    </div>
+
+                    <button
+                        class="w-full py-3 px-4 bg-[#2bffb8] hover:bg-[#193835] text-[#193835] hover:text-white font-bold rounded-lg transition duration-200">
+                        Login
+                    </button>
+
+                    <button
+                        type="button" onclick="window.location.href='myvehicle.html'"
+                        class="w-full py-3 px-4 bg-[#2bffb8] hover:bg-[#193835] text-[#193835] hover:text-white font-bold rounded-lg transition duration-200">
+                        My Vehicle
+                    </button>
+                </form>
+
+                <div class="relative flex items-center py-4">
+                    <div class="flex-grow border-t border-slate-700"></div>
+                    <span class="flex-shrink mx-4 text-xs text-slate-400 uppercase tracking-widest text-center md:text-left">OR continue with</span>
+                    <div class="flex-grow border-t border-slate-700"></div>
+                </div>
+
+                <div class="grid grid-cols-2 gap-4">
+                    <button
+                        class="flex items-center justify-center gap-2 py-3 px-4 border border-slate-700 rounded-xl bg-[#1e293b] hover:bg-slate-800 transition">
+                        <i class="fa-brands fa-google"></i>
+                        <span class="text-sm font-semibold">Sign up with Google</span>
+                    </button>
+                    <button
+                        class="flex items-center justify-center gap-2 py-3 px-4 border border-slate-700 rounded-xl bg-[#1e293b] hover:bg-slate-800 transition">
+                        <i class="fa-brands fa-apple"></i>
+                        <span class="text-sm font-semibold">Sign up with Apple</span>
+                    </button>
+                </div>
+
+                <p class="text-center text-sm text-slate-400 mt-8">
+                    Don't have an account? <a href="signup.html" class="text-[#2bffb8] font-semibold hover:underline">Sign up</a>
+                </p>
+            </div>
+        </div>
+    </div>
+</body>
+
+</html>

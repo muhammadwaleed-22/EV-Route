@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <link rel="stylesheet" href="style.css" />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+        integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+
+    <title>EV Route Vehicles</title>
+</head>
+
+<body class="bg-[#193835]">
+    <div class="h-screen flex relative bg-[#193835]">
+        <input type="checkbox" id="menu-toggle" class="peer hidden" />
+
+        <label for="menu-toggle" class="fixed inset-0 bg-black/50 z-30 hidden peer-checked:block lg:hidden"></label>
+
+        <aside
+            class="fixed lg:static z-40 top-0 left-0 w-[75%] sm:w-[40%] lg:w-[15%] min-h-screen bg-[#0F2220] flex flex-col transform -translate-x-full peer-checked:translate-x-0 lg:translate-x-0 transition-transform duration-300">
+            <div class="flex items-center space-x-4 m-4">
+                <img src="https://api.dicebear.com/7.x/avataaars/svg?seed=Sarah"
+                    class="w-8 h-8 rounded-full bg-white" />
+                <div>
+                    <h3 class="text-white text-[0.85rem] text-lg">Sarah k.</h3>
+                    <p class="text-gray-400 text-[0.55rem] text-sm">EV Enthusiast</p>
+                </div>
+            </div>
+
+            <ul class="m-2 py-4">
+                <li class="p-1 mt-3 rounded-lg text-white hover:bg-[#2bffb8] text-semibold hover:text-[#193835]"><i
+                        class="fa-regular fa-window-restore iccs"></i><a
+                        href="dashboard.html">Dashboard</a></li>
+                <li class="p-1 mt-3 rounded-lg text-white hover:bg-[#2bffb8] hover:text-[#193835]"><i
+                        class="fa-solid fa-map iccs"></i><a href="map.html">Map</a>
+                </li>
+                <li class="p-1 mt-3 rounded-lg bg-[#2bffb8] text-[#193835]"><i
+                        class="fa-solid fa-car icc"></i><a href="myvehicle.html">My Vehicle</a></li>
+                <li class="p-1 mt-3 rounded-lg text-white hover:bg-[#2bffb8] hover:text-[#193835]"><i
+                        class="fa-solid fa-route iccs"></i><a href="#">Trip
+                        Planner</a></li>
+                <li class="p-1 mt-3 rounded-lg text-white hover:bg-[#2bffb8] hover:text-[#193835]"><i
+                        class="fa-solid fa-gears iccs"></i><a href="#">Settings</a>
+                </li>
+                <li class="mt-[240px] text-semibold px-2 rounded-lg text-white"><i class="fa-solid fa-arrow-right-from-bracket iccs"></i><a href="index.html">Logout</a>
+                </li>
+            </ul>
+        </aside>
+
+        <main class="flex-1 flex flex-col mx-6 mt-4">
+            <label for="menu-toggle"
+                class="lg:hidden w-fit mb-4 px-3 py-2 rounded-lg bg-[#2bffb8] text-[#193835] font-semibold">☰</label>
+
+            <h1 class="text-2xl sm:text-3xl lg:text-4xl font-semibold mb-4 text-white">Add Your Vehicle</h1>
+            <p class="text-white">Select your vehicle's make and model to automatically add its details.</p>
+            <div class=" p-6 flex items-start justify-center pt-05">
+                <div class="w-full max-w-5xl grid grid-cols-1 md:grid-cols-2 gap-6">
+                    <div class="w-full">
+                        <label class="block text-gray-400 text-sm mb-2">Make</label>
+                        <div class="relative">
+                            <select
+                                class="block w-full appearance-none bg-[#0F2220] border border-gray-700 text-white py-1 px-4 pr-8 rounded-lg focus:outline-none focus:border-[#2bffb8] focus:[#2bffb8] focus:[#193835]">
+                                <option class="">Tesla</option>
+                                <option class="">Ford</option>
+                                <option class="">Nissan</option>
+                            </select>
+                            <div
+                                class="pointer-events-none absolute inset-y-0 right-0 flex items-center px-2 text-white">
+                                <svg class="fill-current h-4 w-4" xmlns="http://www.w3.org/2000/svg"
+                                    viewBox="0 0 20 20">
+                                    <path
+                                        d="M9.293 12.95l.707.707L15.657 8l-1.414-1.414L10 10.828 5.757 6.586 4.343 8z" />
+                                </svg>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="w-full">
+                        <label class="block text-gray-400 text-sm mb-2">Model</label>
+                        <div class="relative">
+                            <select
+                                class="block w-full appearance-none bg-[#0F2220] border border-gray-700 text-white py-1 px-4 pr-8 rounded-lg focus:outline-none focus:border-[#2bffb8]">
+                                <option>Model 3</option>
+                                <option>Model S</option>
+                                <option>Model X</option>
+                            </select>
+                            <div
+                                class="pointer-events-none absolute inset-y-0 right-0 flex items-center px-2 text-white">
+                                <svg class="fill-current h-4 w-4" xmlns="http://www.w3.org/2000/svg"
+                                    viewBox="0 0 20 20">
+                                    <path
+                                        d="M9.293 12.95l.707.707L15.657 8l-1.414-1.414L10 10.828 5.757 6.586 4.343 8z" />
+                                </svg>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="bg-[#0F2220] w-[90%] shadow-xl/30 rounded-2xl mx-auto flex items-center justify-center p-6 text-white font-sans">
+
+                <div class="max-w-6xl w-full text-center">
+
+                    <div class="mb-10">
+                        <img src="images/myvh.jpg" alt="Tesla Model 3"
+                            class="mx-auto w-60 h-30 max-w-md md:max-w-lg lg:max-w-xl" />
+                        <h1 class="text-2xl md:text-xl font-bold mt-4 tracking-tight">Tesla Model 3 Long Range</h1>
+                        <p class="text-slate-400 text-sm md:text-base mt-2 font-medium">Your selected vehicle details
+                            are displayed below.</p>
+                    </div>
+
+                    <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-4">
+
+                        <div
+                            class="bg-[#193835] rounded-lg p-2 border border-slate-700/50 shadow-xl transition-transform hover:scale-105">
+                            <p class="text-slate-400 text-xs uppercase tracking-widest mb-1">Battery</p>
+                            <p class="text-sm md:text-sm text-white">75 kWh</p>
+                        </div>
+
+                        <div
+                            class="bg-[#193835] rounded-lg p-2 border border-slate-700/50 shadow-xl transition-transform hover:scale-105">
+                            <p class="text-slate-400 text-xs uppercase tracking-widest mb-1">Range</p>
+                            <p class="text-sm md:text-sm text-white">358 miles</p>
+                        </div>
+
+                        <div
+                            class="bg-[#193835] rounded-lg p-2 border border-slate-700/50 shadow-xl transition-transform hover:scale-105">
+                            <p class="text-slate-400 text-xs uppercase tracking-widest mb-1">Port Type</p>
+                            <p class="text-sm md:text-sm text-white">CCS</p>
+                        </div>
+
+                        <div
+                            class="bg-[#193835] rounded-lg p-2 border border-slate-700/50 shadow-xl transition-transform hover:scale-105">
+                            <p class="text-slate-400 text-xs uppercase tracking-widest mb-1">Max Charge</p>
+                            <p class="text-sm md:text-sm text-white">250 kW</p>
+                        </div>
+
+                    </div>
+                </div>
+
+            </div>
+            <!-- <div class="flex flex-col justify-center mx-auto border border-gray-800 width-[80%]">
+                <img class="w-80 h-50 border border-gray-700" src="images/myvh.jpg" alt="">
+                <h3 class="text-white text-center py-1">Tesla Model 3 Long Range</h3>
+                <p class="text-white text-center py-1">Your selected vehicle details are displayed below.</p>
+                <div class="flex flex-row rounded-lg ">
+                    <div>a</div>
+                    <div>b</div>
+                    <div>c</div>
+                    <div>d</div>
+                </div> -->
+    </div>
+    </main>
+    </div>
+
+</body>
+
+</html>
